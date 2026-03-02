@@ -1,0 +1,5 @@
+.envs/*
+.env
+data/postgres/
+data/minio/
+**/__pycache__/
